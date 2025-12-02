@@ -1,0 +1,16 @@
+E:\ЯП\3 сем\ПР\WordChains\WordChains\bin\Debug\dictionary.txt
+E:\ЯП\3 сем\ПР\WordChains\WordChains\bin\Debug\WordChains.exe.config
+E:\ЯП\3 сем\ПР\WordChains\WordChains\bin\Debug\WordChains.exe
+E:\ЯП\3 сем\ПР\WordChains\WordChains\bin\Debug\WordChains.pdb
+E:\ЯП\3 сем\ПР\WordChains\WordChains\obj\Debug\WordChains.csproj.AssemblyReference.cache
+E:\ЯП\3 сем\ПР\WordChains\WordChains\obj\Debug\WordChains.GameForm.resources
+E:\ЯП\3 сем\ПР\WordChains\WordChains\obj\Debug\WordChains.MainMenuForm.resources
+E:\ЯП\3 сем\ПР\WordChains\WordChains\obj\Debug\WordChains.Properties.Resources.resources
+E:\ЯП\3 сем\ПР\WordChains\WordChains\obj\Debug\WordChains.csproj.GenerateResource.cache
+E:\ЯП\3 сем\ПР\WordChains\WordChains\obj\Debug\WordChains.csproj.CoreCompileInputs.cache
+E:\ЯП\3 сем\ПР\WordChains\WordChains\obj\Debug\WordChains.exe
+E:\ЯП\3 сем\ПР\WordChains\WordChains\obj\Debug\WordChains.pdb
+E:\ЯП\3 сем\ПР\WordChains\WordChains\obj\Debug\WordChains.exe.config
+E:\ЯП\3 сем\ПР\WordChains\WordChains\obj\Debug\WordChains.DictionaryViewForm.resources
+E:\ЯП\3 сем\ПР\WordChains\WordChains\obj\Debug\WordChains.RulesForm.resources
+E:\ЯП\3 сем\ПР\WordChains\WordChains\bin\Debug\Resources\bax.wav
